@@ -10,6 +10,9 @@ const STATUS_COLORS = {
   dropped: '#8b4040',
 }
 
+// Toggle to show/hide written reviews on detail pages (data remains stored in src/data/*.js)
+const SHOW_REVIEWS = false
+
 const TYPE_LABELS = {
   movies: 'Movie',
   shows: 'TV Show',
@@ -71,10 +74,12 @@ export default function DetailPage() {
             <span className="detail__rating-label">{item.rating.toFixed(1)} / 10</span>
           </div>
 
-          <div className="detail__review">
-            <h2>My Review</h2>
-            <p>{item.review}</p>
-          </div>
+          {SHOW_REVIEWS && (
+            <div className="detail__review">
+              <h2>My Review</h2>
+              <p>{item.review}</p>
+            </div>
+          )}
         </div>
       </div>
     </div>
