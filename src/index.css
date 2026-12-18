@@ -242,16 +242,14 @@ button { font-family: inherit; }
 .card__image-wrapper::after {
   content: '';
   position: absolute;
-  bottom: 0;
-  right: 0;
-  width: 70%;
-  height: 45%;
+  inset: 0;
   background: radial-gradient(
-    ellipse at bottom right,
+    ellipse 78% 50% at 100% 100%,
     rgba(0, 0, 0, 0.95) 0%,
     rgba(0, 0, 0, 0.7) 30%,
-    rgba(0, 0, 0, 0.3) 55%,
-    transparent 85%
+    rgba(0, 0, 0, 0.32) 55%,
+    rgba(0, 0, 0, 0.1) 76%,
+    rgba(0, 0, 0, 0) 100%
   );
   pointer-events: none;
   z-index: 1;
