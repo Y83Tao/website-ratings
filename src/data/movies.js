@@ -12,6 +12,7 @@ const movies = [
   { id: 'the-shawshank-redemption', title: 'The Shawshank Redemption', year: 1994, rating: 9.0, image: '/the-shawshank-redemption.webp', review: '' },
   { id: 'dune-part-two', title: 'Dune: Part Two', year: 2024, rating: 9.0, image: '/dune-part-two.webp', review: '' },
   { id: 'coco', title: 'Coco', year: 2017, rating: 9.0, image: '/coco.webp', review: '' },
+  { id: 'good-will-hunting', title: 'Good Will Hunting', year: 1997, rating: 9.0, image: '/good-will-hunting.webp', review: '' },
   { id: 'chainsaw-man-reze-arc', title: 'Chainsaw Man The Movie: Reze Arc', year: 2025, rating: 8.7, image: '/chainsaw-man-reze-arc.webp', review: 'My god I wasn\'t really an anime person before watching this but this... this hits. As someone whos sampling movies from every genre and time-period like gathering the infinity stones, this film is undoubtably a unique gem. A film that euphorically captures the purity and joy of romance (even if short lived and a facade), and action scenes that feels like an epileptic fever dream, Chainsaw man takes you on a emotional and dopamine inducing mock 10 jet ride across the pacific. I want more and I want to cry.' },
   { id: 'spider-man-brand-new-day', title: 'Spider-Man: Brand New Day', year: 2026, rating: 8.7, image: '/spider-man-brand-new-day.webp', review: '' },
   { id: 'soul', title: 'Soul', year: 2020, rating: 8.7, image: '/soul.webp', review: '' },
