@@ -74,6 +74,7 @@ const movies = [
   { id: 'shang-chi', title: 'Shang-Chi and the Legend of the Ten Rings', year: 2021, rating: 7.5, image: '/shang-chi.webp', review: '' },
   { id: 'dune-part-three', title: 'Dune: Part Three', year: 2026, rating: 7.5, image: '/dune-part-three.webp', review: '' },
   { id: 'brokeback-mountain', title: 'Brokeback Mountain', year: 2005, rating: 7.5, image: '/brokeback-mountain.webp', review: '' },
+  { id: 'whiplash', title: 'Whiplash', year: 2014, rating: 7.5, image: '/whiplash.webp', review: '' },
   { id: 'tenet', title: 'Tenet', year: 2020, rating: 7.0, image: '/tenet.webp', review: 'I have no idea what I just watched' },
   { id: 'fury', title: 'Fury', year: 2014, rating: 7.0, image: '/fury.webp', review: '' },
   { id: 'superman', title: 'Superman', year: 2025, rating: 7.0, image: '/superman25.webp', review: '' },
